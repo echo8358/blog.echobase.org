@@ -1,0 +1,18 @@
+services:
+  jekyll:
+    image: jekyll/jekyll:4.4.1
+    environment:
+      # Let Chirpy read post history from the host checkout.
+      GIT_CONFIG_COUNT: '1'
+      GIT_CONFIG_KEY_0: safe.directory
+      GIT_CONFIG_VALUE_0: /srv/jekyll
+    command:
+      - sh
+      - -ec
+      - |
+        bundle install
+        exec bundle exec jekyll serve --host 0.0.0.0
+    volumes:
+      - .:/srv/jekyll
+    ports:
+      - '4000:4000'
