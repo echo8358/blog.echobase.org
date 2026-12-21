@@ -14,30 +14,29 @@ timezone: America/Denver
 # jekyll-seo-tag settings › https://github.com/jekyll/jekyll-seo-tag/blob/master/docs/usage.md
 # ↓ --------------------------
 
-title: deltabluejay # the main title
+title: echo # the main title
 
-tagline: Cybersecurity student and avid CTF player # it will display as the subtitle
+tagline: Echo's blog # it will display as the subtitle
 
 description: >- # used by seo meta and the atom feed
-  Cybersecurity student and avid CTF player.
+  Echo's blog
 
 # Fill in the protocol & hostname for your site.
 # E.g. 'https://username.github.io', note that it does not end with a '/'.
-url: "https://deltabluejay.me"
+url: "https://blog.echobase.org"
 
 github:
-  username: deltabluejay # change to your GitHub username
+  username: echo8358 # change to your GitHub username
 
 # some configuration for this goes in /_data/contact.yml for some reason
 social:
   # Change to your full name.
   # It will be displayed as the default author of the posts and the copyright owner in the Footer
-  name: deltabluejay
-  email: deltabluejay@deltabluejay.me # change to your email address
+  name: echo
+  email: blog@echobase.org # change to your email address
   links:
     # The first element serves as the copyright owner's link
-    - https://github.com/deltabluejay
-    - https://ctftime.org/user/144403/
+    - https://github.com/echo8358
 
 # Site Verification Settings
 webmaster_verifications:
@@ -64,7 +63,7 @@ analytics:
     id: # fill in your Matomo ID
     domain: # fill in your Matomo domain
   cloudflare:
-    id: 1a762ed5b2e044f0a90f2872591476d4
+    id: # TODO
   fathom:
     id: # fill in your Fathom Site ID
 
@@ -93,11 +92,11 @@ theme_mode: # [light | dark]
 cdn:
 
 # the avatar on sidebar, support local or CORS resources
-avatar: /assets/img/deltabluejay.jpg
+avatar: /assets/img/echobase.png
 
 # The URL of the site-wide social preview image used in SEO `og:image` meta tag.
 # It can be overridden by a customized `page.image` in front matter.
-social_preview_image: /assets/img/deltabluejay.jpg # string, local or CORS resources
+social_preview_image: /assets/img/echobase.png # string, local or CORS resources
 
 # boolean type, the global switch for TOC in posts.
 toc: true
@@ -110,7 +109,7 @@ comments:
     shortname: # fill with the Disqus shortname. › https://help.disqus.com/en/articles/1717111-what-s-a-shortname
   # utterances settings › https://utteranc.es/
   utterances:
-    repo: deltabluejay/deltabluejay.github.io # <gh-username>/<repo>
+    repo: echo8358/blog.echobase.org # <gh-username>/<repo>
     issue_term: pathname # < url | pathname | title | ...>
     label: utterances
   # Giscus options › https://giscus.app

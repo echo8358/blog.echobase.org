@@ -1,5 +1,5 @@
-# deltabluejay.me
-[deltabluejay.me](https://deltabluejay.me)
+# blog.echobase.org
+[blog.echobase.org](https://blog.echobase.org)
 
 ## Development
 Simply spin up the docker container:

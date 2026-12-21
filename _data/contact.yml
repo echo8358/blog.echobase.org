@@ -3,25 +3,25 @@
 - type: github
   icon: "fab fa-github"
   
-- type: CTFtime
-  icon: fa-regular fa-flag
-  url: 'https://ctftime.org/user/144403/'
+#- type: CTFtime
+  #icon: fa-regular fa-flag
+  #url: 'https://ctftime.org/user/144403/'
 
-- type: linkedin
-  icon: 'fab fa-linkedin'   # icons powered by <https://fontawesome.com/>
-  url:  'https://www.linkedin.com/in/ava-petersen/'                  # Fill with your Linkedin homepage
+#- type: linkedin
+  #icon: 'fab fa-linkedin'   # icons powered by <https://fontawesome.com/>
+  #url:  ''                  # Fill with your Linkedin homepage
 
-- type: mastodon
-  icon: 'fab fa-mastodon'   # icons powered by <https://fontawesome.com/>
-  url:  'https://ioc.exchange/@deltabluejay'                  # Fill with your Mastodon account page, rel="me" will be applied for verification
+#- type: mastodon
+  #icon: 'fab fa-mastodon'   # icons powered by <https://fontawesome.com/>
+  #url:  ''                  # Fill with your Mastodon account page, rel="me" will be applied for verification
 
 - type: email
   icon: "fas fa-envelope"
   noblank: true # open link in current tab
 
-- type: rss
-  icon: "fas fa-rss"
-  noblank: true
+#- type: rss
+  #icon: "fas fa-rss"
+  #noblank: true
 
 # Uncomment and complete the url below to enable more contact options
 #
