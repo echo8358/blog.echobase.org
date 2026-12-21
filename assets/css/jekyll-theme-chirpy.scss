@@ -1,0 +1,215 @@
+---
+# Only the main Sass file needs front matter in the YAML header
+---
+
+@use 'main{%- if jekyll.environment == 'production' -%} .bundle{%- endif -%}';
+
+/* ============================================================
+   VS Code "Default High Contrast Dark" palette
+   bg #000000 | fg #ffffff | accent #6fc60b | links #3793ff
+   Applied to BOTH light and dark modes so the site always
+   matches, regardless of the theme toggle.
+   ============================================================ */
+
+$hc-bg: #000000;
+$hc-fg: #ffffff;
+$hc-accent: #6FC3DF; /* green — used by VS Code HC for borders/focus */
+$hc-link: #3793ff;
+$hc-hover: #2b2b2b;
+$hc-border: #6FC3DF;
+
+@mixin hc-palette {
+  color-scheme: dark;
+
+  /* Basics */
+  --main-bg: #{$hc-bg};
+  --mask-bg: #1f1f1f;
+  --main-border-color: #{$hc-border};
+  --text-color: #{$hc-fg};
+  --text-muted-color: #e8e8e8;
+  --text-muted-highlight-color: #{$hc-fg};
+  --heading-color: #{$hc-fg};
+  --label-color: #e8e8e8;
+
+  /* Blockquotes */
+  --blockquote-border-color: #{$hc-accent};
+  --blockquote-text-color: #e8e8e8;
+
+  /* Links */
+  --link-color: #{$hc-link};
+  --link-underline-color: #{$hc-link};
+
+  /* Buttons & inputs */
+  --button-bg: #{$hc-bg};
+  --btn-border-color: #{$hc-border};
+  --btn-backtotop-color: #{$hc-fg};
+  --btn-backtotop-border-color: #{$hc-border};
+  --checkbox-color: #4d4d4d;
+  --checkbox-checked-color: #{$hc-accent};
+  --input-focus-border-color: #{$hc-accent};
+
+  /* Images */
+  --img-bg: #{$hc-bg};
+  --shimmer-bg: linear-gradient(
+    90deg,
+    rgb(255 255 255 / 0%) 0%,
+    rgb(60 60 60 / 100%) 50%,
+    rgb(255 255 255 / 0%) 100%
+  );
+
+  /* Dropdown menus */
+  --menu-bg: #{$hc-bg};
+  --menu-border-color: #{$hc-border};
+  --menu-shadow-color: rgb(111 198 11 / 30%);
+  --menu-active-color: #{$hc-fg};
+  --menu-highlight-bg: #{$hc-hover};
+
+  /* Sidebar */
+  --site-title-color: #{$hc-fg};
+  --site-subtitle-color: #{$hc-accent};
+  --sidebar-bg: #{$hc-bg};
+  --sidebar-border-color: #{$hc-border};
+  --sidebar-muted-color: #e8e8e8;
+  --sidebar-active-color: #{$hc-accent};
+  --sidebar-hover-bg: #{$hc-hover};
+  --sidebar-btn-bg: #{$hc-bg};
+  --sidebar-btn-color: #{$hc-fg};
+  --avatar-border-color: #{$hc-accent};
+
+  /* Topbar & search */
+  --topbar-bg: rgb(0 0 0 / 85%);
+  --topbar-text-color: #{$hc-fg};
+  --search-border-color: #{$hc-border};
+  --search-icon-color: #{$hc-fg};
+  --search-tag-bg: #{$hc-bg};
+
+  /* Post list / pagination / TOC */
+  --post-list-text-color: #{$hc-fg};
+  --btn-patinator-text-color: #{$hc-fg};
+  --btn-paginator-hover-color: #{$hc-hover};
+  --toc-highlight: #{$hc-accent};
+  --toc-popup-border-color: #{$hc-border};
+  --btn-share-color: #e8e8e8;
+  --btn-share-hover-color: #{$hc-accent};
+
+  /* Cards & footnotes */
+  --card-bg: #{$hc-bg};
+  --card-hover-bg: #{$hc-hover};
+  --card-shadow: rgb(11 200 200 / 25%) 0 0 0 1px;
+  --footnote-target-bg: #003a3a;
+
+  /* Tables */
+  --tb-odd-bg: #0d0d0d;
+  --tb-border-color: #{$hc-border};
+  --dash-color: #{$hc-accent};
+
+  /* Keyboard & prompts */
+  --kbd-wrap-color: #{$hc-border};
+  --kbd-text-color: #{$hc-fg};
+  --kbd-bg-color: #{$hc-bg};
+  --prompt-text-color: #{$hc-fg};
+  --prompt-tip-bg: #06220a;
+  --prompt-tip-icon-color: #{$hc-accent};
+  --prompt-info-bg: #001d3d;
+  --prompt-info-icon-color: #{$hc-link};
+  --prompt-warning-bg: #2b1d00;
+  --prompt-warning-icon-color: #e3b341;
+  --prompt-danger-bg: #2e0a0a;
+  --prompt-danger-icon-color: #f48771;
+
+  /* Tags & categories */
+  --tag-border: #{$hc-border};
+  --tag-shadow: #{$hc-border};
+  --tag-hover: #{$hc-hover};
+  --categories-border: #{$hc-border};
+  --categories-hover-bg: #{$hc-hover};
+  --categories-icon-hover-color: #{$hc-accent};
+
+  /* Timeline */
+  --timeline-color: #{$hc-border};
+  --timeline-node-bg: #{$hc-accent};
+  --timeline-year-dot-color: #{$hc-bg};
+
+  /* Code blocks (VS Code HC syntax-ish) */
+  --language-border-color: #{$hc-border};
+  --highlight-bg-color: #{$hc-bg};
+  --highlighter-rouge-color: #{$hc-fg};
+  --highlight-lineno-color: #a0a0a0;
+  --inline-code-bg: #1a1a1a;
+  --code-color: #d7ba7d;
+  --code-header-text-color: #e8e8e8;
+  --code-header-muted-color: #{$hc-border};
+  --code-header-icon-color: #{$hc-fg};
+  --clipboard-checked-color: #{$hc-accent};
+}
+
+:root[data-bs-theme="light"] {
+  @include hc-palette;
+}
+
+:root[data-bs-theme="dark"] {
+  @include hc-palette;
+}
+
+/* Syntax highlighting tokens — approximate VS Code HC Dark */
+:root[data-bs-theme] .highlight {
+  .k,
+  .kd,
+  .kn,
+  .kp,
+  .kr,
+  .kt {
+    color: #5796e6; /* keywords */
+  }
+
+  .s,
+  .s1,
+  .s2,
+  .sb,
+  .sc,
+  .sd,
+  .se,
+  .sh,
+  .si,
+  .sx {
+    color: #e0abab; /* strings */
+  }
+
+  .c,
+  .c1,
+  .cm,
+  .cs {
+    color: #a0a0a0; /* comments */
+  }
+
+  .m,
+  .mi,
+  .mf,
+  .mh,
+  .mo {
+    color: #b4e89d; /* numbers */
+  }
+
+  .nf,
+  .fm {
+    color: #dcdcaa; /* functions */
+  }
+
+  .nc,
+  .ncd,
+  .nn,
+  .nb,
+  .bp {
+    color: #4ec9b0; /* types/classes/builtins */
+  }
+
+  .o,
+  .ow {
+    color: #ffd9b3; /* operators */
+  }
+}
+
+/* Divider between sidebar and main content */
+#sidebar {
+  border-right: 1px solid #{$hc-border};
+}

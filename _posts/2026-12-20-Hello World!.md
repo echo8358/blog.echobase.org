@@ -2,8 +2,8 @@
 title: Hello, World!
 description: >-
   My very first blog post
-categories: [init]
-tags: [init]
+categories: [misc]
+tags: []
 pin: true
 media_subpath: '/assets/img/posts/blog'
 ---
